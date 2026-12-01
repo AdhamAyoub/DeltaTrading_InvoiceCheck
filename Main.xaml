@@ -290,7 +290,7 @@
                                     <InArgument x:TypeArguments="x:Object">["HOLD"]</InArgument>
                                   </Assign.Value>
                                 </Assign>
-                                <Assign DisplayName="AssigSet reason – Amount differsn" sap:VirtualizedContainerService.HintSize="416,165.6" sap2010:WorkflowViewState.IdRef="Assign_10">
+                                <Assign DisplayName="Set reason – Amount differs" sap:VirtualizedContainerService.HintSize="416,165.6" sap2010:WorkflowViewState.IdRef="Assign_10">
                                   <Assign.To>
                                     <OutArgument x:TypeArguments="x:Object">[CurrentRow("Reason")]</OutArgument>
                                   </Assign.To>
