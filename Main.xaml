@@ -121,21 +121,21 @@
         <x:Boolean x:Key="IsExpanded">True</x:Boolean>
       </scg:Dictionary>
     </sap:WorkflowViewStateService.ViewState>
-    <Sequence sap2010:Annotation.AnnotationText="Reads the daily invoice list, applies BR-01 to BR-03 in order, and writes READY or HOLD with a reason to output.xlsx." DisplayName="Invoice Check - Main" sap:VirtualizedContainerService.HintSize="683.2,4218.4" sap2010:WorkflowViewState.IdRef="Sequence_13">
+    <Sequence sap2010:Annotation.AnnotationText="Reads the daily invoice list, applies BR-01 to BR-03 in order, and writes READY or HOLD with a reason to output.xlsx." DisplayName="Invoice Check - Main" sap:VirtualizedContainerService.HintSize="683.2,4912" sap2010:WorkflowViewState.IdRef="Sequence_13">
       <sap:WorkflowViewStateService.ViewState>
         <scg:Dictionary x:TypeArguments="x:String, x:Object">
           <x:Boolean x:Key="IsExpanded">True</x:Boolean>
           <x:Boolean x:Key="IsAnnotationDocked">True</x:Boolean>
         </scg:Dictionary>
       </sap:WorkflowViewStateService.ViewState>
-      <Sequence DisplayName="1. Read Invoices" sap:VirtualizedContainerService.HintSize="649.6,56.8" sap2010:WorkflowViewState.IdRef="Sequence_14">
+      <Sequence DisplayName="1. Read Invoices" sap:VirtualizedContainerService.HintSize="649.6,750.4" sap2010:WorkflowViewState.IdRef="Sequence_14">
         <sap:WorkflowViewStateService.ViewState>
           <scg:Dictionary x:TypeArguments="x:String, x:Object">
-            <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+            <x:Boolean x:Key="IsExpanded">True</x:Boolean>
             <x:Boolean x:Key="IsPinned">False</x:Boolean>
           </scg:Dictionary>
         </sap:WorkflowViewStateService.ViewState>
-        <ueab:ExcelApplicationCard DisplayName="Open invoices.xlsx" sap:VirtualizedContainerService.HintSize="616,492.8" sap2010:WorkflowViewState.IdRef="ExcelApplicationCard_1" ResizeWindow="None" WorkbookPath="C:\Users\Farah\OneDrive\Desktop\adham (1)\team Project\invoices.xlsx">
+        <ueab:ExcelApplicationCard DisplayName="Open invoices.xlsx" sap:VirtualizedContainerService.HintSize="616,492.8" sap2010:WorkflowViewState.IdRef="ExcelApplicationCard_1" ResizeWindow="None" WorkbookPath="invoices.xlsx">
           <ueab:ExcelApplicationCard.Body>
             <ActivityAction x:TypeArguments="ue:IWorkbookQuickHandle">
               <ActivityAction.Argument>
